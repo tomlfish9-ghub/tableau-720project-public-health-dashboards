@@ -22,7 +22,7 @@ The project demonstrates the use of Tableau to organize, analyze, and communicat
 - Class filter to focus on obesity and weight status.
 - Tooltips displaying values for individual states and years.
 
-**Data Source:** https://catalog.data.gov/dataset/nutrition-physical-activity-and-obesity-behavioral-risk-factor-surveillance-system-f39ce
+**Data Source:** CDC – Nutrition, Physical Activity, and Obesity
 
 **Filtered Dataset:** `data/adult_obesity_brfss_extract.csv`
 
