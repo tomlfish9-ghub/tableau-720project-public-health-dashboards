@@ -22,7 +22,7 @@ The project demonstrates the use of Tableau to organize, analyze, and communicat
 - Class filter to focus on obesity and weight status.
 - Tooltips displaying values for individual states and years.
 
-**Data Source:** CDC – Nutrition, Physical Activity, and Obesity
+**Data Source:** [CDC – Nutrition, Physical Activity, and Obesity](https://catalog.data.gov/dataset/nutrition-physical-activity-and-obesity-behavioral-risk-factor-surveillance-system-f39ce)
 
 **Filtered Dataset:** `data/adult_obesity_brfss_extract.csv`
 
@@ -112,4 +112,3 @@ The CSV extracts are available in the [`data/`](data/) folder.
 ## Project Purpose
 
 This project demonstrates the application of data visualization techniques to public health data, with an emphasis on communicating trends, geographic differences, and population health indicators through interactive dashboards.
-
