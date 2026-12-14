@@ -29,7 +29,7 @@ The project demonstrates the use of Tableau to organize, analyze, and communicat
 **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/views/8_4FinalProject_Fisher_Tom/Adultobesityweightstatusestimates)
 
 **Dashboard Preview:**
-
+![Adult Obesity Dashboard](screenshots/adult-obesity.png)
 
 
 ---
@@ -53,7 +53,7 @@ The project demonstrates the use of Tableau to organize, analyze, and communicat
 **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/views/8_4FinalProject_Fisher_Tom/Adultsaged35mortalityrateper100000population)
 
 **Dashboard Preview:**
-
+![Heart Disease Mortality Dashboard](screenshots/heart-disease-mortality.png)
 
 
 ---
@@ -77,7 +77,7 @@ The project demonstrates the use of Tableau to organize, analyze, and communicat
 **Interactive Dashboard:** [View on Tableau Public](https://public.tableau.com/views/8_4FinalProject_Fisher_Tom/Age-adjustedprevalence)
 
 **Dashboard Preview:**
-
+![Diabetes Prevalence Dashboard](screenshots/diabetes-prevalence.png)
 
 
 ---
